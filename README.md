@@ -62,8 +62,7 @@ Tables used: `orders`, `deliveries`, `customers`, `restaurants` (plus `order_ite
 ├── sql/            SQL queries for the 12 questions
 ├── powerbi/        Power BI file (.pbix)
 ├── reports/        PDF export of the dashboard
-├── images/         Dashboard screenshots
-└── data/           Source CSV files (or a note on where to get them)
+└── images/         Dashboard screenshots
 ```
 
 ## How to use
