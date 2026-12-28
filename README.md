@@ -73,4 +73,4 @@ Tables used: `orders`, `deliveries`, `customers`, `restaurants` (plus `order_ite
 
 ## Author
 
-Muhamad Shefeeq  |  [LinkedIn](https://www.linkedin.com/in/muhamad-shefeeq)
+Muhamad Shefeeq  |  [LinkedIn](https://www.linkedin.com/in/muhamad-shefeeq-0aa6a7322)
